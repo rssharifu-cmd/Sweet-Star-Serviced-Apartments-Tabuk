@@ -1,0 +1,3 @@
+# Management prototype mode: keep noindex until authorized for public launch
+User-agent: *
+Disallow: /

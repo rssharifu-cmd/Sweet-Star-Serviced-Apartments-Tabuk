@@ -1,11 +1,32 @@
-<div align="center">
+# Sweet Star Serviced Apartments — Tabuk (Management Website Proposal)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bilingual (Arabic RTL default / English LTR) hospitality website prototype prepared by **NetVentures** (`https://netventures.online`) for management review of **Sweet Star Serviced Apartments** (`سويت ستار للشقق المخدومة`) in Tabuk, Saudi Arabia.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
+- React 19 + TypeScript
+- Vite + Tailwind CSS v4
+- React Router (`react-router-dom`)
+- Lucide Icons (`lucide-react`)
+- Motion (`motion/react`)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Project Structure
+- `src/data/property.ts` — Centralized property configuration, configurable display name, address, phone, reputation snapshot, and `previewMode` toggle.
+- `src/data/apartments.ts` — Three verified accommodation categories (`Two-Bedroom Apartment`, `Basic King Room`, `Deluxe Apartment`) mapped to room-specific authentic photographs.
+- `src/data/amenities.ts` — Verified property-wide and selected-unit facilities.
+- `src/data/gallery.ts` — Verified local WebP photography manifest.
+- `src/data/tabuk.ts` — Local Tabuk destinations and Google Maps directions links.
+- `src/locales/ar.json` & `src/locales/en.json` — Complete Arabic and English localization dictionaries.
+- `public/images/` — Optimized WebP property photographs organized by area (`exterior`, `lobby`, `rooms`, `apartments`, `kitchens`, `bathrooms`).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development & Build
+```bash
+npm install
+npm run dev
+npm run lint
+npm run build
+```
 
-</div>
+## Deployment Readiness
+- **Vercel**: Configured via `vercel.json` SPA rewrites.
+- **Cloudflare Pages**: Configured via `public/_redirects`.
+- **Search Indexing**: Intentionally set to `noindex, nofollow` (`index.html` + `public/robots.txt`) until management authorizes public launch.

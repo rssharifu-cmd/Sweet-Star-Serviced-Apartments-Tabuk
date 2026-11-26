@@ -1,0 +1,15 @@
+:root {
+  --color-primary: #34302C;
+  --color-accent: #A58B70;
+  --color-background: #F7F4EF;
+  --color-surface: #FFFFFF;
+  --color-stone: #D6C9BC;
+  --color-muted: #776D64;
+  --color-gold: #B99A6C;
+  --color-text: #252321;
+
+  --font-en-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-en-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-ar-display: 'Noto Kufi Arabic', 'IBM Plex Sans Arabic', sans-serif;
+  --font-ar-body: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+}

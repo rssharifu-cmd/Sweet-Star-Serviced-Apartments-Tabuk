@@ -1,0 +1,259 @@
+{
+  "previewNotice": "Unofficial website concept prepared for Sweet Star management review.",
+  "nav": {
+    "home": "Home",
+    "accommodation": "Accommodation",
+    "facilities": "Facilities",
+    "gallery": "Gallery",
+    "exploreTabuk": "Explore Tabuk",
+    "corporate": "Corporate Stays",
+    "about": "About Us",
+    "contact": "Contact",
+    "bookStay": "Book Your Stay",
+    "menu": "Menu",
+    "closeMenu": "Close Menu"
+  },
+  "mobileNav": {
+    "call": "Call",
+    "directions": "Directions",
+    "inquiry": "Booking Inquiry"
+  },
+  "hero": {
+    "kicker": "Al Muruj · Al Bazai Street · Tabuk",
+    "headline": "More Than a Stay. A Place to Feel at Home.",
+    "description": "Discover comfortable serviced apartments in the heart of Tabuk, thoughtfully suited to families, business travellers and extended stays.",
+    "primaryCta": "Explore Apartments",
+    "secondaryCta": "Request Availability",
+    "scrollCue": "Scroll to explore"
+  },
+  "home": {
+    "introEyebrow": "Residential Hospitality in Al Muruj",
+    "introTitle": "Quiet Space & Practical Comfort in Tabuk",
+    "introBody": "Situated on Al Bazai Street in Tabuk’s Al Muruj district, Sweet Star Serviced Apartments combines generous residential floor plans with a 24-hour marble reception lobby and traditional Arabic coffee hospitality.",
+    "introReadMore": "Read more about Sweet Star",
+    "apartmentsEyebrow": "Verified Accommodation",
+    "apartmentsTitle": "Spacious Apartments & King Rooms",
+    "apartmentsSubtitle": "Thoughtfully arranged living spaces for visiting families, solo business travellers, and extended project stays.",
+    "viewAllApartments": "View All Accommodation",
+    "facilitiesEyebrow": "Facilities & Essentials",
+    "facilitiesTitle": "Practical Amenities for Everyday Living",
+    "facilitiesSubtitle": "Clearly documented property-wide services and in-apartment features with zero overstated claims.",
+    "viewAllFacilities": "Explore All Facilities",
+    "galleryEyebrow": "Authentic Property Photography",
+    "galleryTitle": "Inside Sweet Star Serviced Apartments",
+    "gallerySubtitle": "Verified photographs of the stone exterior, reception lobby, bedrooms, living lounges, kitchens, and marble bathrooms.",
+    "viewFullGallery": "Open Full Gallery",
+    "corporateEyebrow": "Business & Long-Term Visits",
+    "corporateTitle": "Comfortable Living. Flexible Stays.",
+    "corporateBody": "Independent living rooms, practical kitchenettes, dedicated work desks in selected units, and 24-hour front desk support designed around multi-day work and family stays in Tabuk.",
+    "corporateCta": "Submit Corporate Inquiry",
+    "tabukEyebrow": "Around the City",
+    "tabukTitle": "Conveniently Located in Tabuk",
+    "tabukBody": "Discover historic landmarks, public gardens, modern shopping malls, and regional transit connections across Tabuk.",
+    "tabukCta": "Explore Tabuk Guide",
+    "ratesNotice": "Contact us for current rates."
+  },
+  "apartments": {
+    "pageTitle": "Rooms & Apartments",
+    "pageSubtitle": "Verified accommodation categories featuring generous floor plans and residential comfort in Tabuk.",
+    "sizeLabel": "Size",
+    "sqmUnit": "m²",
+    "sizeUnconfirmed": "Pending management confirmation",
+    "bedroomsLabel": "Bedrooms",
+    "capacityLabel": "Maximum Occupancy",
+    "guestsUnit": "guests",
+    "bedsLabel": "Bed Configuration",
+    "viewDetails": "View Apartment Details",
+    "requestAvailability": "Request Availability",
+    "ratesLine": "Contact us for current rates.",
+    "publishedCategory": "Published Booking Category",
+    "verifiedAmenities": "Verified Amenities in This Category",
+    "otherCategories": "Other Accommodation Categories",
+    "backToAll": "Back to All Accommodation",
+    "photoOf": "Photo {current} of {total}",
+    "prevPhoto": "Previous photo",
+    "nextPhoto": "Next photo"
+  },
+  "facilities": {
+    "pageTitle": "Facilities & Services",
+    "pageSubtitle": "Transparent overview of property-wide amenities and features available in selected apartments.",
+    "propertyWideTitle": "Property-Wide Facilities",
+    "selectedUnitsTitle": "Available in Selected Apartments",
+    "propertyWideBadge": "Property-wide",
+    "selectedUnitsBadge": "Selected units",
+    "transparencyNote": "Transparency note: Swimming pool, spa, fitness center, full-service restaurant, or complimentary breakfast are intentionally omitted unless formally confirmed by management."
+  },
+  "gallery": {
+    "pageTitle": "Property Photo Gallery",
+    "pageSubtitle": "Real photographs of Sweet Star Serviced Apartments in Tabuk — no stock imagery or artificial renders.",
+    "categories": {
+      "all": "All",
+      "exterior": "Exterior",
+      "lobby": "Reception & Lobby",
+      "bedrooms": "Bedrooms",
+      "living": "Living Rooms",
+      "apartments": "Apartments",
+      "kitchen": "Kitchen",
+      "bathrooms": "Bathrooms"
+    },
+    "closeLightbox": "Close lightbox",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "manifestToggle": "Management Asset Manifest & Upload Check",
+    "manifestNote": "Local WebP asset inventory showing source references and authorization status, plus a browser-only preview uploader for management review.",
+    "uploadLabel": "Preview additional local photo (review only)",
+    "uploadHint": "Uploaded files preview locally in your browser session and are not stored on a remote server."
+  },
+  "reputation": {
+    "eyebrow": "Guest Reputation Snapshot",
+    "title": "Published Ratings Across Platforms",
+    "verificationNotice": "Researched figures shown per platform; management should verify latest live totals prior to public launch.",
+    "bookingTitle": "Booking.com Research Snapshot",
+    "bookingCount": "Based on {count} reviews",
+    "googleTitle": "Previously Reported Google Rating",
+    "googleCount": "Approximately {count} reviews",
+    "separatePlatformsNote": "Platform ratings are presented independently without blending scores across services.",
+    "readReviews": "Read Reviews on Google Maps",
+    "metrics": {
+      "staff": "Staff",
+      "cleanliness": "Cleanliness",
+      "location": "Location",
+      "comfort": "Comfort",
+      "value": "Value for money",
+      "facilities": "Facilities",
+      "wifi": "Wi-Fi"
+    }
+  },
+  "booking": {
+    "pageTitle": "Booking Inquiry",
+    "pageSubtitle": "Complete your stay details to generate a structured inquiry summary and WhatsApp preview.",
+    "previewSafeguardTitle": "Management Preview Mode Active",
+    "previewSafeguardDesc": "Accidental live message transmission is disabled by default during review. You can preview and copy your message, or manually confirm before opening WhatsApp.",
+    "checkIn": "Check-in Date",
+    "checkOut": "Check-out Date",
+    "selectDates": "Select dates from calendar",
+    "adults": "Adults",
+    "children": "Children",
+    "apartment": "Apartment Preference",
+    "selectApartment": "Select an accommodation category",
+    "guestName": "Full Name (Optional)",
+    "guestPhone": "Contact Phone (Optional)",
+    "notes": "Additional Notes (Optional)",
+    "notesPlaceholder": "E.g., quiet floor preference or washing machine request if available...",
+    "submitButton": "Generate Inquiry Summary",
+    "summaryTitle": "Booking Inquiry Summary",
+    "whatsappPreviewTitle": "WhatsApp Message Preview",
+    "copyMessage": "Copy Message",
+    "copied": "Copied",
+    "confirmLiveSend": "I understand this is a preview and wish to open WhatsApp",
+    "openWhatsapp": "Open in WhatsApp (+966 55 345 7776)",
+    "noAutoConfirmNote": "This form prepares an availability inquiry only and does not represent a confirmed booking or online payment.",
+    "nightsCount": "{count} nights",
+    "errors": {
+      "checkInRequired": "Please select a check-in date.",
+      "checkOutRequired": "Please select a check-out date.",
+      "checkOutAfterCheckIn": "Check-out date must be after check-in date.",
+      "apartmentRequired": "Please choose an apartment category.",
+      "adultsInvalid": "At least 1 adult is required."
+    }
+  },
+  "corporate": {
+    "pageTitle": "Comfortable Living. Flexible Stays.",
+    "pageSubtitle": "Thoughtfully suited to business travellers, company accommodation coordinators, project teams, families, and extended-stay visitors in Tabuk.",
+    "pillarsTitle": "Built for Longer Visits & Project Teams",
+    "pillars": [
+      {
+        "title": "Separate Living Areas",
+        "body": "Multi-seat living rooms distinct from sleeping quarters give colleagues and families room to unwind or work."
+      },
+      {
+        "title": "Practical Kitchenettes",
+        "body": "Electric hotplate, refrigerator, microwave, and kettle support independent day-to-day living."
+      },
+      {
+        "title": "24-Hour Desk & Al Muruj Access",
+        "body": "Round-the-clock reception, elevator access, parking, and reliable Wi-Fi in a quiet residential district."
+      }
+    ],
+    "transparencyNote": "Note: Specific corporate contract terms, monthly rates, or special discounts are omitted until formally approved by management.",
+    "formTitle": "Corporate & Extended-Stay Inquiry",
+    "fields": {
+      "companyName": "Company or Organization Name",
+      "contactPerson": "Contact Person",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "guests": "Number of Guests",
+      "apartmentsCount": "Number of Apartments",
+      "arrivalDate": "Expected Arrival Date",
+      "duration": "Expected Duration",
+      "requirements": "Additional Requirements"
+    },
+    "durations": {
+      "weekly": "1–2 Weeks",
+      "monthly": "1 Month",
+      "multiMonth": "2+ Months",
+      "project": "Custom Project Schedule"
+    },
+    "submit": "Preview Corporate Inquiry",
+    "previewTitle": "Corporate Inquiry Summary",
+    "errors": {
+      "companyRequired": "Please enter the company or organization name.",
+      "contactRequired": "Please enter a contact person name.",
+      "phoneRequired": "Please enter a valid phone number.",
+      "emailInvalid": "Please enter a valid email address.",
+      "dateRequired": "Please select an expected arrival date."
+    }
+  },
+  "exploreTabuk": {
+    "pageTitle": "Explore Tabuk",
+    "pageSubtitle": "Notable heritage landmarks, public gardens, retail centers, and airport access across Tabuk.",
+    "directionsBtn": "Get Directions on Google Maps",
+    "note": "Note: Direct map links are provided without unverified driving distances or estimated travel times.",
+    "baseCardTitle": "Your Base in Al Muruj",
+    "baseCardBody": "Located on Al Bazai Street in Al Muruj, Sweet Star offers a calm residential starting point for exploring Tabuk."
+  },
+  "about": {
+    "pageTitle": "About Sweet Star Serviced Apartments",
+    "pageSubtitle": "Calm residential hospitality in the Al Muruj district of Tabuk, Saudi Arabia.",
+    "storyTitle": "Architectural Identity & Guest Experience",
+    "storyBody1": "Sweet Star welcomes guests behind a warm beige stone facade with an accessible ground-floor entrance and street-front parking. Inside, the marble reception lobby operates 24 hours a day alongside a traditional Arabic coffee station.",
+    "storyBody2": "Guest apartments feature cream walls, neutral taupe upholstery, warm indirect ceiling lighting, wooden headboards, blackout curtains, and practical kitchenettes designed for comfortable everyday stays.",
+    "identityBoxTitle": "Observed Branding & Registration Reference",
+    "listingNameLabel": "English Listing Name",
+    "signageNameLabel": "Exterior Signage Text",
+    "arabicNameLabel": "Official Arabic Name",
+    "regLabel": "Published Expedia Property ID",
+    "addressLabel": "Property Address",
+    "proposalTitle": "About This NetVentures Concept",
+    "proposalBody": "Prepared by NetVentures as an interactive website proposal for Sweet Star management. All photography, room configurations, and facility claims strictly reflect verified property observations."
+  },
+  "contact": {
+    "pageTitle": "Contact & Location",
+    "pageSubtitle": "Direct phone access, Al Muruj location map, reception hours, and general inquiry preview.",
+    "addressTitle": "Address",
+    "phoneTitle": "Telephone",
+    "receptionTitle": "Reception Hours",
+    "callNow": "Call Reception",
+    "getDirections": "Get Directions",
+    "whatsappPreviewBtn": "WhatsApp Inquiry Preview",
+    "mapTitle": "Location Map",
+    "mapCaption": "Al Muruj, Al Bazai Street, Tabuk 47913 — use Get Directions for exact turn-by-turn navigation via Google Maps.",
+    "formTitle": "General Inquiry Form",
+    "formSubtitle": "In preview mode, inquiries generate a local preview rather than transmitting external messages.",
+    "nameLabel": "Your Name",
+    "phoneLabel": "Phone Number",
+    "subjectLabel": "Subject",
+    "messageLabel": "Message",
+    "sendInquiry": "Prepare Inquiry Preview",
+    "inquiryReady": "Your inquiry preview is ready below.",
+    "noEmailNotice": "An official property email address is intentionally omitted until confirmed by management."
+  },
+  "footer": {
+    "address": "Al Muruj, Al Bazai Street, Tabuk 47913, Saudi Arabia",
+    "exploreTitle": "Explore",
+    "servicesTitle": "Services & Info",
+    "contactTitle": "Contact",
+    "conceptCredit": "Website concept by",
+    "prototypeDisclaimer": "Unofficial website concept prepared for Sweet Star management review. All pricing, reservation policies, and commercial details require management approval before launch."
+  }
+}
