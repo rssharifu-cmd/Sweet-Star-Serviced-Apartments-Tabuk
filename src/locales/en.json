@@ -102,14 +102,22 @@
     "manifestToggle": "Management Asset Manifest & Upload Check",
     "manifestNote": "Local WebP asset inventory showing source references and authorization status, plus a browser-only preview uploader for management review.",
     "uploadLabel": "Preview additional local photo (review only)",
-    "uploadHint": "Uploaded files preview locally in your browser session and are not stored on a remote server."
+    "uploadHint": "Uploaded files preview locally in your browser session and are not stored on a remote server.",
+    "tableId": "ID",
+    "tablePath": "Local WebP Path",
+    "tableSource": "Source Upload",
+    "tableCategory": "Category",
+    "tableStatus": "Status",
+    "verifiedStatus": "Verified Property Upload"
   },
   "reputation": {
     "eyebrow": "Guest Reputation Snapshot",
     "title": "Published Ratings Across Platforms",
     "verificationNotice": "Researched figures shown per platform; management should verify latest live totals prior to public launch.",
+    "bookingPlatformLabel": "Booking.com",
     "bookingTitle": "Booking.com Research Snapshot",
     "bookingCount": "Based on {count} reviews",
+    "googlePlatformLabel": "Google",
     "googleTitle": "Previously Reported Google Rating",
     "googleCount": "Approximately {count} reviews",
     "separatePlatformsNote": "Platform ratings are presented independently without blending scores across services.",

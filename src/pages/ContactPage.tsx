@@ -12,29 +12,33 @@ export function ContactPage() {
   const [phone, setPhone] = useState('');
   const [subject, setSubject] = useState('');
   const [message, setMessage] = useState('');
-  const [error, setError] = useState<string | null>(null);
-  const [preparedMessage, setPreparedMessage] = useState<string | null>(null);
+  const [hasError, setHasError] = useState(false);
+  const [hasSubmitted, setHasSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !phone.trim() || !message.trim()) {
-      setError(
-        lang === 'ar'
-          ? 'يرجى تعبئة الاسم ورقم الجوال ونص الرسالة.'
-          : 'Please complete your name, phone number, and message.'
-      );
-      setPreparedMessage(null);
+      setHasError(true);
+      setHasSubmitted(false);
       return;
     }
 
-    setError(null);
-    const composed =
-      lang === 'ar'
-        ? `استفسار عام — سويت ستار تبوك\nالاسم: ${name.trim()}\nالجوال: ${phone.trim()}\nالموضوع: ${subject.trim() || 'عام'}\nالرسالة: ${message.trim()}`
-        : `General Inquiry — Sweet Star Tabuk\nName: ${name.trim()}\nPhone: ${phone.trim()}\nSubject: ${subject.trim() || 'General'}\nMessage: ${message.trim()}`;
-
-    setPreparedMessage(composed);
+    setHasError(false);
+    setHasSubmitted(true);
   };
+
+  const error = hasError
+    ? lang === 'ar'
+      ? 'يرجى تعبئة الاسم ورقم الجوال ونص الرسالة.'
+      : 'Please complete your name, phone number, and message.'
+    : null;
+
+  const preparedMessage =
+    hasSubmitted && !hasError
+      ? lang === 'ar'
+        ? `استفسار عام — سويت ستار تبوك\nالاسم: ${name.trim()}\nالجوال: ${phone.trim()}\nالموضوع: ${subject.trim() || 'عام'}\nالرسالة: ${message.trim()}`
+        : `General Inquiry — Sweet Star Tabuk\nName: ${name.trim()}\nPhone: ${phone.trim()}\nSubject: ${subject.trim() || 'General'}\nMessage: ${message.trim()}`
+      : null;
 
   return (
     <div className="pt-14 sm:pt-16">
@@ -70,10 +74,9 @@ export function ContactPage() {
                   {t.contact.addressTitle}
                 </p>
                 <p className="text-base font-medium text-[#252321]">
-                  {PROPERTY_CONFIG.location.addressEn}
-                </p>
-                <p className="text-base font-medium text-[#252321]" dir="rtl">
-                  {PROPERTY_CONFIG.location.addressAr}
+                  {lang === 'ar'
+                    ? PROPERTY_CONFIG.location.addressAr
+                    : PROPERTY_CONFIG.location.addressEn}
                 </p>
               </div>
 
@@ -140,7 +143,7 @@ export function ContactPage() {
                   rel="noopener noreferrer"
                   className="text-xs font-medium text-[#A58B70] hover:text-[#34302C] inline-flex items-center gap-1"
                 >
-                  <span>Google Maps</span>
+                  <span>{lang === 'ar' ? 'خرائط جوجل' : 'Google Maps'}</span>
                   <ExternalLink className="w-3 h-3" strokeWidth={1.5} />
                 </a>
               </div>

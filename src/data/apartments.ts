@@ -3,6 +3,7 @@ export interface ApartmentCategory {
   id: string;
   nameEn: string;
   publishedNameEn: string;
+  publishedNameAr: string;
   nameAr: string;
   shortDescEn: string;
   shortDescAr: string;
@@ -37,6 +38,7 @@ export const APARTMENTS: ApartmentCategory[] = [
     id: 'two-bedroom',
     nameEn: 'Two-Bedroom Apartment',
     publishedNameEn: 'Two-Bedroom Apartment',
+    publishedNameAr: 'شقة بغرفتي نوم',
     nameAr: 'شقة بغرفتي نوم',
     shortDescEn:
       'A spacious two-bedroom apartment designed for guests seeking the comfort and convenience of a residential-style stay in Tabuk.',
@@ -137,6 +139,7 @@ export const APARTMENTS: ApartmentCategory[] = [
     id: 'basic-king',
     nameEn: 'Basic King Room',
     publishedNameEn: 'Basic Double or Twin Room, 1 King Bed',
+    publishedNameAr: 'غرفة قياسية بسرير مزدوج أو منفرد — سرير ملكي واحد',
     nameAr: 'غرفة بسرير ملكي',
     shortDescEn:
       'A comfortable accommodation option offering a relaxing environment for individual travellers and couples visiting Tabuk.',
@@ -211,6 +214,7 @@ export const APARTMENTS: ApartmentCategory[] = [
     id: 'deluxe-apartment',
     nameEn: 'Deluxe Apartment',
     publishedNameEn: 'Deluxe Apartment',
+    publishedNameAr: 'شقة ديلوكس',
     nameAr: 'شقة ديلوكس',
     shortDescEn:
       'An inviting apartment offering additional flexibility and living space for guests travelling together.',

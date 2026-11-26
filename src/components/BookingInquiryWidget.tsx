@@ -33,8 +33,15 @@ export function BookingInquiryWidget({
   const [guestPhone, setGuestPhone] = useState('');
   const [notes, setNotes] = useState('');
 
-  const [errors, setErrors] = useState<string[]>([]);
-  const [submittedSummary, setSubmittedSummary] = useState<string | null>(null);
+  type BookingErrorKey =
+    | 'checkInRequired'
+    | 'checkOutRequired'
+    | 'checkOutAfterCheckIn'
+    | 'apartmentRequired'
+    | 'adultsInvalid';
+
+  const [errorKeys, setErrorKeys] = useState<BookingErrorKey[]>([]);
+  const [hasSubmitted, setHasSubmitted] = useState(false);
   const [copied, setCopied] = useState(false);
   const [confirmLivePreviewSend, setConfirmLivePreviewSend] = useState(false);
 
@@ -87,24 +94,27 @@ export function BookingInquiryWidget({
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const validationErrors: string[] = [];
+    const validationKeys: BookingErrorKey[] = [];
 
-    if (!checkIn) validationErrors.push(t.booking.errors.checkInRequired);
-    if (!checkOut) validationErrors.push(t.booking.errors.checkOutRequired);
+    if (!checkIn) validationKeys.push('checkInRequired');
+    if (!checkOut) validationKeys.push('checkOutRequired');
     if (checkIn && checkOut && checkOut <= checkIn) {
-      validationErrors.push(t.booking.errors.checkOutAfterCheckIn);
+      validationKeys.push('checkOutAfterCheckIn');
     }
-    if (!apartmentId) validationErrors.push(t.booking.errors.apartmentRequired);
-    if (adults < 1) validationErrors.push(t.booking.errors.adultsInvalid);
+    if (!apartmentId) validationKeys.push('apartmentRequired');
+    if (adults < 1) validationKeys.push('adultsInvalid');
 
-    setErrors(validationErrors);
-    if (validationErrors.length === 0) {
-      setSubmittedSummary(buildWhatsappMessage());
+    setErrorKeys(validationKeys);
+    if (validationKeys.length === 0) {
+      setHasSubmitted(true);
       setCopied(false);
     } else {
-      setSubmittedSummary(null);
+      setHasSubmitted(false);
     }
   };
+
+  const errors = errorKeys.map((key) => t.booking.errors[key]);
+  const submittedSummary = hasSubmitted && errorKeys.length === 0 ? buildWhatsappMessage() : null;
 
   const handleCopy = async () => {
     if (!submittedSummary) return;
@@ -153,7 +163,7 @@ export function BookingInquiryWidget({
               onChange={(inDate, outDate) => {
                 setCheckIn(inDate);
                 setCheckOut(outDate);
-                setErrors([]);
+                setErrorKeys([]);
               }}
             />
 

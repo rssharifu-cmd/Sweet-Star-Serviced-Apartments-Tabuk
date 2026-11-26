@@ -18,31 +18,39 @@ export function CorporateStaysPage() {
   const [duration, setDuration] = useState('monthly');
   const [requirements, setRequirements] = useState('');
 
-  const [errors, setErrors] = useState<string[]>([]);
-  const [previewText, setPreviewText] = useState<string | null>(null);
+  type CorporateErrorKey =
+    | 'companyRequired'
+    | 'contactRequired'
+    | 'phoneRequired'
+    | 'emailInvalid'
+    | 'dateRequired';
+
+  const [errorKeys, setErrorKeys] = useState<CorporateErrorKey[]>([]);
+  const [hasSubmitted, setHasSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const errs: string[] = [];
-    if (!companyName.trim()) errs.push(t.corporate.errors.companyRequired);
-    if (!contactPerson.trim()) errs.push(t.corporate.errors.contactRequired);
-    if (!phone.trim() || phone.trim().length < 7) errs.push(t.corporate.errors.phoneRequired);
+    const errs: CorporateErrorKey[] = [];
+    if (!companyName.trim()) errs.push('companyRequired');
+    if (!contactPerson.trim()) errs.push('contactRequired');
+    if (!phone.trim() || phone.trim().length < 7) errs.push('phoneRequired');
     if (!email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      errs.push(t.corporate.errors.emailInvalid);
+      errs.push('emailInvalid');
     }
-    if (!arrivalDate) errs.push(t.corporate.errors.dateRequired);
+    if (!arrivalDate) errs.push('dateRequired');
 
-    setErrors(errs);
-    if (errs.length > 0) {
-      setPreviewText(null);
-      return;
-    }
+    setErrorKeys(errs);
+    setHasSubmitted(errs.length === 0);
+  };
 
-    const durationLabel =
-      t.corporate.durations[duration as keyof typeof t.corporate.durations];
+  const errors = errorKeys.map((k) => t.corporate.errors[k]);
 
-    const summary =
-      lang === 'ar'
+  const durationLabel =
+    t.corporate.durations[duration as keyof typeof t.corporate.durations];
+
+  const previewText =
+    hasSubmitted && errorKeys.length === 0
+      ? lang === 'ar'
         ? [
             `استفسار إقامة شركات / إقامة طويلة — سويت ستار تبوك`,
             `الجهة / الشركة: ${companyName.trim()}`,
@@ -68,10 +76,8 @@ export function CorporateStaysPage() {
             requirements.trim() ? `Additional Requirements: ${requirements.trim()}` : '',
           ]
             .filter(Boolean)
-            .join('\n');
-
-    setPreviewText(summary);
-  };
+            .join('\n')
+      : null;
 
   return (
     <div className="pt-14 sm:pt-16">

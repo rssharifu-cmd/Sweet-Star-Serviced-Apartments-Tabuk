@@ -73,7 +73,8 @@ export function ApartmentDetailPage() {
                 {title}
               </h1>
               <p className="mt-2 text-sm text-[#776D64]">
-                {t.apartments.publishedCategory}: {apartment.publishedNameEn}
+                {t.apartments.publishedCategory}:{' '}
+                {lang === 'ar' ? apartment.publishedNameAr : apartment.publishedNameEn}
               </p>
             </div>
             <p className="text-sm font-medium text-[#34302C]">{t.apartments.ratesLine}</p>

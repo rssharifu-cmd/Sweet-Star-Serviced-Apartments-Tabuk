@@ -230,11 +230,11 @@ export function GalleryPage() {
                   <table className="w-full text-xs text-start border-collapse">
                     <thead>
                       <tr className="border-b border-[#D6C9BC] text-[#776D64]">
-                        <th className="py-2 pe-4 font-medium">ID</th>
-                        <th className="py-2 pe-4 font-medium">Local WebP Path</th>
-                        <th className="py-2 pe-4 font-medium">Source Upload</th>
-                        <th className="py-2 pe-4 font-medium">Category</th>
-                        <th className="py-2 font-medium">Status</th>
+                        <th className="py-2 pe-4 font-medium">{t.gallery.tableId}</th>
+                        <th className="py-2 pe-4 font-medium">{t.gallery.tablePath}</th>
+                        <th className="py-2 pe-4 font-medium">{t.gallery.tableSource}</th>
+                        <th className="py-2 pe-4 font-medium">{t.gallery.tableCategory}</th>
+                        <th className="py-2 font-medium">{t.gallery.tableStatus}</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-[#D6C9BC]/50 tabular-nums">
@@ -250,7 +250,7 @@ export function GalleryPage() {
                           <td className="py-2 pe-4 text-[#776D64]">
                             {t.gallery.categories[item.category]}
                           </td>
-                          <td className="py-2 text-[#34302C]">{item.authorizationStatus}</td>
+                          <td className="py-2 text-[#34302C]">{t.gallery.verifiedStatus}</td>
                         </tr>
                       ))}
                     </tbody>

@@ -45,7 +45,7 @@ export function ReputationSection() {
             <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-4 pb-6 border-b border-[#D6C9BC]/70">
               <div>
                 <p className="text-xs font-medium text-[#776D64] uppercase tracking-wider">
-                  {booking.platform}
+                  {t.reputation.bookingPlatformLabel}
                 </p>
                 <h3 className="font-display text-xl sm:text-2xl font-semibold text-[#252321] mt-1">
                   {t.reputation.bookingTitle}
@@ -90,7 +90,7 @@ export function ReputationSection() {
           <div className="lg:col-span-4 bg-[#34302C] text-white p-6 sm:p-8 flex flex-col justify-between">
             <div>
               <p className="text-xs font-medium text-[#D6C9BC] uppercase tracking-wider">
-                {google.platform}
+                {t.reputation.googlePlatformLabel}
               </p>
               <h3 className="font-display text-xl sm:text-2xl font-semibold text-white mt-1">
                 {t.reputation.googleTitle}

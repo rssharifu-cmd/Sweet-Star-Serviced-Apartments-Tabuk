@@ -15,18 +15,24 @@ interface LanguageContextValue {
 
 const STORAGE_KEY = 'sweetstar_lang';
 
+function getInitialLanguage(): Language {
+  if (typeof window !== 'undefined') {
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    if (urlLang === 'en' || urlLang === 'ar') {
+      return urlLang;
+    }
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved === 'en' || saved === 'ar') {
+      return saved;
+    }
+  }
+  return 'ar';
+}
+
 const LanguageContext = createContext<LanguageContextValue | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Language>(() => {
-    if (typeof window !== 'undefined') {
-      const saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved === 'en' || saved === 'ar') {
-        return saved;
-      }
-    }
-    return 'ar';
-  });
+  const [lang, setLangState] = useState<Language>(getInitialLanguage);
 
   useEffect(() => {
     const html = document.documentElement;
